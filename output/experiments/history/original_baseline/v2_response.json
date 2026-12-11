@@ -1,0 +1,117 @@
+{
+  "project_name": "Northvale Freight Carbon Intelligence Platform",
+  "reporting_date": "30 April 2027",
+  "executive_summary": {
+    "finding": "The project is currently over budget and behind schedule, with critical issues impacting progress.",
+    "implication": "Management must prioritize resolution of open issues and address cost overruns to realign project performance.",
+    "source_refs": [
+      "D07",
+      "D09",
+      "D28"
+    ]
+  },
+  "financial_performance": [
+    {
+      "finding": "The Budget at Completion (BAC) is €222,000, with an Earned Value (EV) of €132,000 and an Actual Cost (AC) of €140,500.",
+      "implication": "The project is currently over budget with a Cost Performance Index (CPI) of 0.94 and a Cost Variance (CV) of €-8,500, indicating inefficiencies in spending.",
+      "source_refs": [
+        "D07"
+      ]
+    },
+    {
+      "finding": "The Estimate at Completion (EAC) is projected at €236,295.45, leading to a Variance at Completion (VAC) of €-14,295.45.",
+      "implication": "The project is forecasted to exceed its budget if current cost efficiency persists, which is not an approved revised budget.",
+      "source_refs": [
+        "D07"
+      ]
+    }
+  ],
+  "schedule_performance": [
+    {
+      "finding": "The baseline finish date is set for 18 June 2027, but a forecast slip of 7 working days is anticipated, pushing the completion to 29 June 2027.",
+      "implication": "Delays are primarily due to dependencies on resolving issues with Carrier C and testing phases, which may impact overall project delivery.",
+      "source_refs": [
+        "D29"
+      ]
+    },
+    {
+      "finding": "Milestones for initiation, planning, and design have been accepted, while the build milestone is pending acceptance.",
+      "implication": "Pending milestones indicate that the project is not yet ready for the next phases, which could further delay the timeline.",
+      "source_refs": [
+        "D11"
+      ]
+    }
+  ],
+  "critical_risks": [
+    {
+      "finding": "The highest-priority risks include Carrier C mapping delays and missing weights, both scoring 16, with mitigation strategies in place.",
+      "implication": "These risks pose significant threats to project timelines and budget, necessitating immediate management attention and action.",
+      "source_refs": [
+        "D27",
+        "D28"
+      ]
+    },
+    {
+      "finding": "The aggregate threat Expected Monetary Value (EMV) is €19,900, exceeding the remaining contingency of €14,000.",
+      "implication": "Management should consider developing a recovery plan as the EMV indicates potential financial exposure beyond available reserves.",
+      "source_refs": [
+        "D28"
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "finding": "There are three open high-severity issues related to Carrier C schema changes, missing shipment weights, and factor version absence.",
+      "implication": "These issues must be resolved promptly to prevent further delays and ensure project quality.",
+      "source_refs": [
+        "D09"
+      ]
+    }
+  ],
+  "quality_and_sustainability": [
+    {
+      "finding": "Quality control measurements show gaps in mandatory field completeness (94.0% vs. target 98%) and traceable factor records (97.0% vs. target 100%).",
+      "implication": "These gaps indicate potential risks to data integrity and compliance, necessitating corrective actions before proceeding.",
+      "source_refs": [
+        "D19",
+        "D21"
+      ]
+    }
+  ],
+  "release_readiness": [
+    {
+      "finding": "Final acceptance gates for security testing and User Acceptance Testing (UAT) remain pending, with no critical defects reported yet.",
+      "implication": "The project cannot proceed to launch until these tests are completed and passed, delaying the overall timeline.",
+      "source_refs": [
+        "D33"
+      ]
+    }
+  ],
+  "management_decisions": [
+    {
+      "finding": "Pending decisions include assistance for Carrier C mapping at a proposed cost of €4,500 and additional QA sampling at €1,800.",
+      "implication": "Approval of these decisions is crucial to mitigate risks and ensure project continuity.",
+      "source_refs": [
+        "D28"
+      ]
+    }
+  ],
+  "recommended_actions": [
+    {
+      "finding": "It is recommended to correct the missing weights and backfill factor versions as high-priority actions.",
+      "implication": "Addressing these issues will help align project quality with requirements and facilitate acceptance of the build.",
+      "source_refs": [
+        "D21"
+      ]
+    }
+  ],
+  "missing_information": [
+    {
+      "finding": "Actual earned value and actual cost data for May and June are not available.",
+      "implication": "The absence of this data limits the ability to assess ongoing project performance and make informed decisions.",
+      "source_refs": [
+        "D30"
+      ]
+    }
+  ]
+}

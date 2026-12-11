@@ -1,0 +1,115 @@
+{
+  "project_name": "Northvale Freight Carbon Intelligence Platform",
+  "reporting_date": "30 April 2027",
+  "executive_summary": {
+    "finding": "The project is currently over budget and behind schedule, with significant open issues impacting progress.",
+    "implication": "Management must prioritize issue resolution and cost control to avoid further delays and budget overruns.",
+    "source_refs": [
+      "D07",
+      "D09"
+    ]
+  },
+  "financial_performance": [
+    {
+      "finding": "The BAC is €222,000, with an EAC of €236,295.45 indicating a projected overrun.",
+      "implication": "The project is currently over budget, with a VAC of €-14,295.45 suggesting a need for cost management strategies.",
+      "source_refs": [
+        "D07"
+      ]
+    },
+    {
+      "finding": "CPI is 0.94 and SPI is 0.917, indicating cost inefficiency and schedule delays.",
+      "implication": "The project is not performing as planned, necessitating corrective actions to improve efficiency.",
+      "source_refs": [
+        "D07"
+      ]
+    }
+  ],
+  "schedule_performance": [
+    {
+      "finding": "The project has a baseline finish date of 18 June 2027, with a forecast slip of 7 working days.",
+      "implication": "The revised forecast completion date is now 29 June 2027, impacting project timelines.",
+      "source_refs": [
+        "D29"
+      ]
+    },
+    {
+      "finding": "Build milestone is pending acceptance, while test and launch milestones are also pending.",
+      "implication": "Delays in the build phase may affect subsequent milestones and overall project delivery.",
+      "source_refs": [
+        "D11"
+      ]
+    }
+  ],
+  "critical_risks": [
+    {
+      "finding": "High-priority risks include carrier C mapping delays and missing weights, both scoring 16.",
+      "implication": "These risks could significantly impact project timelines and costs if not mitigated promptly.",
+      "source_refs": [
+        "D27"
+      ]
+    },
+    {
+      "finding": "Total threat EMV is €19,900, exceeding the remaining contingency of €14,000.",
+      "implication": "Management should prepare a recovery plan as the current contingency may not cover potential impacts.",
+      "source_refs": [
+        "D28"
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "finding": "There are three open high-severity issues related to carrier C schema changes and missing shipment weights.",
+      "implication": "These issues must be resolved by their due dates to prevent further project delays.",
+      "source_refs": [
+        "D09"
+      ]
+    }
+  ],
+  "quality_and_sustainability": [
+    {
+      "finding": "Mandatory field completeness is at 94%, below the target of 98%, indicating a gap.",
+      "implication": "This gap in data quality needs to be addressed to ensure compliance and project integrity.",
+      "source_refs": [
+        "D19",
+        "D21"
+      ]
+    }
+  ],
+  "release_readiness": [
+    {
+      "finding": "Final tests for security and UAT are pending, with no evidence of critical defect testing completed.",
+      "implication": "Release readiness is compromised until these tests are conducted and passed.",
+      "source_refs": [
+        "D33"
+      ]
+    }
+  ],
+  "management_decisions": [
+    {
+      "finding": "Pending decisions include mapping assistance for carrier C and additional QA sampling.",
+      "implication": "Approval of these decisions is critical to address current issues and improve project performance.",
+      "source_refs": [
+        "D28"
+      ]
+    }
+  ],
+  "recommended_actions": [
+    {
+      "finding": "It is recommended to correct the missing weights and backfill factor versions before build acceptance.",
+      "implication": "Addressing these high-priority actions will help mitigate risks and improve project quality.",
+      "source_refs": [
+        "D21"
+      ]
+    }
+  ],
+  "missing_information": [
+    {
+      "finding": "Actual EV and AC for May and June are not available, limiting financial forecasting accuracy.",
+      "implication": "The absence of this data hinders effective decision-making regarding budget and schedule management.",
+      "source_refs": [
+        "D07"
+      ]
+    }
+  ]
+}

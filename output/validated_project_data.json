@@ -1,0 +1,403 @@
+{
+  "project_name": "Northvale Freight Carbon Intelligence Platform",
+  "reporting_date": "2027-04-30",
+  "case_type": "Synthetic training case",
+  "schedule": {
+    "baseline_finish": "2027-06-18",
+    "forecast_finish": "2027-06-29",
+    "forecast_delay_working_days": 7,
+    "critical_path": "A01 through A20",
+    "total_float": "Zero",
+    "forecast_basis": "Simulated remaining-duration forecast",
+    "source_refs": [
+      "D29"
+    ]
+  },
+  "milestones": [
+    {
+      "name": "Initiation",
+      "target_date": "2027-01-15",
+      "status": "Accepted",
+      "source_ref": "D11"
+    },
+    {
+      "name": "Planning",
+      "target_date": "2027-02-05",
+      "status": "Accepted",
+      "source_ref": "D11"
+    },
+    {
+      "name": "Design",
+      "target_date": "2027-03-05",
+      "status": "Accepted",
+      "source_ref": "D11"
+    },
+    {
+      "name": "Build",
+      "target_date": "2027-04-30",
+      "status": "Pending",
+      "source_ref": "D11"
+    },
+    {
+      "name": "Test",
+      "target_date": "2027-05-28",
+      "status": "Pending",
+      "source_ref": "D11"
+    },
+    {
+      "name": "Launch",
+      "target_date": "2027-06-18",
+      "status": "Pending",
+      "source_ref": "D11"
+    }
+  ],
+  "open_issues": [
+    {
+      "issue_id": "I01",
+      "description": "Carrier C changes schema without advance notice",
+      "severity": "High",
+      "owner": "Data Engineer",
+      "due_date": "2027-05-07",
+      "status": "Open",
+      "response": "Mapping workshop",
+      "source_ref": "D09"
+    },
+    {
+      "issue_id": "I02",
+      "description": "Missing shipment weight in pilot sample",
+      "severity": "High",
+      "owner": "Data Engineer",
+      "due_date": "2027-05-10",
+      "status": "Open",
+      "response": "Reject/quarantine and request corrections",
+      "source_ref": "D09"
+    },
+    {
+      "issue_id": "I03",
+      "description": "Factor version absent in 3% of records",
+      "severity": "Medium",
+      "owner": "Sustainability Lead",
+      "due_date": "2027-05-12",
+      "status": "Open",
+      "response": "Backfill traceability",
+      "source_ref": "D09"
+    }
+  ],
+  "risks": [
+    {
+      "risk_id": "RK01",
+      "description": "Carrier C mapping delays",
+      "type": "Threat",
+      "probability_score": 4,
+      "impact_score": 4,
+      "risk_score": 16,
+      "probability_percent": 65.0,
+      "impact_eur": 12000.0,
+      "owner": "Data Engineer",
+      "response": "Mitigate; contract mapping",
+      "source_ref": "D27"
+    },
+    {
+      "risk_id": "RK02",
+      "description": "Missing weights reduce coverage",
+      "type": "Threat",
+      "probability_score": 4,
+      "impact_score": 4,
+      "risk_score": 16,
+      "probability_percent": 55.0,
+      "impact_eur": 10000.0,
+      "owner": "Data Engineer",
+      "response": "Mitigate; quarantine and correction",
+      "source_ref": "D27"
+    },
+    {
+      "risk_id": "RK03",
+      "description": "Factor traceability gaps",
+      "type": "Threat",
+      "probability_score": 3,
+      "impact_score": 4,
+      "risk_score": 12,
+      "probability_percent": 35.0,
+      "impact_eur": 8000.0,
+      "owner": "Sustainability Lead",
+      "response": "Mitigate; version audit",
+      "source_ref": "D27"
+    },
+    {
+      "risk_id": "RK04",
+      "description": "Security test reveals critical defect",
+      "type": "Threat",
+      "probability_score": 2,
+      "impact_score": 5,
+      "risk_score": 10,
+      "probability_percent": 20.0,
+      "impact_eur": 15000.0,
+      "owner": "QA Lead",
+      "response": "Mitigate; early test",
+      "source_ref": "D27"
+    },
+    {
+      "risk_id": "RK05",
+      "description": "Operations training delay",
+      "type": "Threat",
+      "probability_score": 2,
+      "impact_score": 3,
+      "risk_score": 6,
+      "probability_percent": 20.0,
+      "impact_eur": 4000.0,
+      "owner": "Operations Lead",
+      "response": "Mitigate; backup sessions",
+      "source_ref": "D27"
+    },
+    {
+      "risk_id": "OP01",
+      "description": "Reuse ingestion connector",
+      "type": "Opportunity",
+      "probability_score": 3,
+      "impact_score": 3,
+      "risk_score": 9,
+      "probability_percent": 45.0,
+      "impact_eur": 6000.0,
+      "owner": "Platform Engineer",
+      "response": "Enhance; reusable schema",
+      "source_ref": "D27"
+    }
+  ],
+  "risk_exposure": {
+    "threat_emv_eur": 19900.0,
+    "opportunity_emv_eur": 2700.0,
+    "remaining_contingency_eur": 14000.0,
+    "management_reserve_eur": 12000.0,
+    "reserve_status": "Threat EMV exceeds remaining contingency by €5,900; management reserve is untouched.",
+    "source_refs": [
+      "D28"
+    ]
+  },
+  "quality_metrics": [
+    {
+      "metric_id": "Q01",
+      "metric": "Mandatory field completeness",
+      "target": "≥98%",
+      "measured": "94.0%",
+      "status": "Gap",
+      "owner": "Data Engineer",
+      "source_ref": "D19"
+    },
+    {
+      "metric_id": "Q02",
+      "metric": "Reference calculation error",
+      "target": "≤2%",
+      "measured": "1.4%",
+      "status": "Pass",
+      "owner": "Sustainability Lead",
+      "source_ref": "D19"
+    },
+    {
+      "metric_id": "Q03",
+      "metric": "Traceable factor records",
+      "target": "100%",
+      "measured": "97.0%",
+      "status": "Gap",
+      "owner": "Sustainability Lead",
+      "source_ref": "D19"
+    },
+    {
+      "metric_id": "Q04",
+      "metric": "Dashboard reconciliation error",
+      "target": "≤1%",
+      "measured": "0.8%",
+      "status": "Pass",
+      "owner": "QA Lead",
+      "source_ref": "D19"
+    },
+    {
+      "metric_id": "Q05",
+      "metric": "Critical security defects",
+      "target": "0",
+      "measured": "Not tested",
+      "status": "Pending",
+      "owner": "QA Lead",
+      "source_ref": "D19"
+    },
+    {
+      "metric_id": "Q06",
+      "metric": "UAT pass rate",
+      "target": "≥95%",
+      "measured": "Not tested",
+      "status": "Pending",
+      "owner": "Operations Lead",
+      "source_ref": "D19"
+    }
+  ],
+  "quality_actions": [
+    {
+      "priority": "High",
+      "action": "Correct missing weights and rerun sample",
+      "owner": "Data Engineer",
+      "source_ref": "D21"
+    },
+    {
+      "priority": "Medium",
+      "action": "Backfill factor version and audit lineage",
+      "owner": "Sustainability Lead",
+      "source_ref": "D21"
+    },
+    {
+      "priority": "Gate",
+      "action": "Complete security and UAT",
+      "owner": "QA / Operations",
+      "source_ref": "D21"
+    }
+  ],
+  "release_readiness": {
+    "current_status": "Pending due to untested conditions.",
+    "release_criteria": [
+      "All Must requirements",
+      "Zero critical defects",
+      "UAT ≥95%",
+      "Sponsor sign-off"
+    ],
+    "pending_evidence": [
+      "Final security tests",
+      "UAT results",
+      "Sponsor approval"
+    ],
+    "source_refs": [
+      "D33"
+    ]
+  },
+  "management_decisions": [
+    {
+      "decision": "Carrier C mapping assistance (CR04)",
+      "proposed_cost_eur": 4500.0,
+      "status": "Pending CCB",
+      "source_ref": "D28"
+    },
+    {
+      "decision": "Additional QA sampling",
+      "proposed_cost_eur": 1800.0,
+      "status": "Proposed; PM review",
+      "source_ref": "D28"
+    },
+    {
+      "decision": "Connector reuse investigation",
+      "proposed_cost_eur": null,
+      "status": "Proposed; business case needed",
+      "source_ref": "D28"
+    }
+  ],
+  "executive_analysis": {
+    "summary": {
+      "finding": "The project is currently behind schedule and over budget, with significant open issues impacting release readiness.",
+      "source_refs": [
+        "D07",
+        "D09",
+        "D28"
+      ]
+    },
+    "financial_implications": {
+      "finding": "The project is over budget with a negative cost variance of €14,295 and an estimated cost at completion of €236,295, assuming current cost efficiency continues.",
+      "source_refs": [
+        "D07",
+        "D28"
+      ]
+    },
+    "key_implications": [
+      {
+        "finding": "Unresolved issues may delay the build acceptance and subsequent milestones.",
+        "source_refs": [
+          "D09",
+          "D11"
+        ]
+      },
+      {
+        "finding": "Quality gaps in mandatory fields and traceability could hinder compliance and operational effectiveness.",
+        "source_refs": [
+          "D19"
+        ]
+      },
+      {
+        "finding": "The threat EMV exceeds the remaining contingency, indicating potential financial strain if risks materialize.",
+        "source_refs": [
+          "D27",
+          "D28"
+        ]
+      },
+      {
+        "finding": "Pending tests and approvals limit the ability to confirm release readiness and project viability.",
+        "source_refs": [
+          "D33"
+        ]
+      }
+    ],
+    "recommended_actions": [
+      {
+        "action": "Prioritize resolution of high-severity issues I01 and I02 to mitigate immediate risks to project timeline.",
+        "rationale": "Addressing these issues is critical to maintaining the project schedule and ensuring compliance.",
+        "source_refs": [
+          "D09",
+          "D21"
+        ]
+      },
+      {
+        "action": "Conduct security tests and UAT to validate quality metrics and ensure readiness for launch.",
+        "rationale": "Final testing is essential to confirm that the project meets all release criteria.",
+        "source_refs": [
+          "D19",
+          "D33"
+        ]
+      },
+      {
+        "action": "Review and approve proposed costs for mapping assistance and additional QA sampling to address identified gaps.",
+        "rationale": "Timely approval will facilitate necessary corrective actions and prevent further delays.",
+        "source_refs": [
+          "D28"
+        ]
+      },
+      {
+        "action": "Develop a recovery plan to address the forecasted schedule slip and manage stakeholder expectations.",
+        "rationale": "A proactive approach will help mitigate the impact of delays on project stakeholders.",
+        "source_refs": [
+          "D29"
+        ]
+      }
+    ],
+    "missing_information": [
+      {
+        "information": "Actual earned value and actual cost for May and June.",
+        "impact": "Limits the ability to assess ongoing financial performance and forecast future expenditures.",
+        "source_refs": [
+          "D07"
+        ]
+      },
+      {
+        "information": "Final results from security tests and UAT.",
+        "impact": "Prevents confirmation of release readiness and compliance with quality standards.",
+        "source_refs": [
+          "D33"
+        ]
+      },
+      {
+        "information": "Cost estimates for connector reuse investigation.",
+        "impact": "Hinders decision-making regarding resource allocation and project adjustments.",
+        "source_refs": [
+          "D28"
+        ]
+      },
+      {
+        "information": "Approval status for proposed management decisions.",
+        "impact": "Limits the ability to implement necessary corrective actions in a timely manner.",
+        "source_refs": [
+          "D28"
+        ]
+      },
+      {
+        "information": "Confirmation of owners and deadlines for corrective actions.",
+        "impact": "Affects accountability and the timely resolution of open issues.",
+        "source_refs": [
+          "D21"
+        ]
+      }
+    ]
+  }
+}

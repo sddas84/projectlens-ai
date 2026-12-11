@@ -1,0 +1,8 @@
+{
+  "model": "gpt-4o-mini-2024-07-18",
+  "input_tokens": 4221,
+  "output_tokens": 2870,
+  "total_tokens": 7091,
+  "response_time_seconds": 42.77,
+  "finish_reason": "stop"
+}
