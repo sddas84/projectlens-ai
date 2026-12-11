@@ -5,6 +5,25 @@
 Ironhack — AI Consulting & Integration  
 Week 2 — Mini AI Creator Project
 
+## Project Team
+
+**Developed by:**
+
+- Soma Deb Das
+- Patricia Luengo
+
+**Programme:** Ironhack — AI Consulting & Integration
+
+**Project:** Week 2 — Mini AI Creator Project
+
+**Date:** 11 December 2026
+
+This application was developed as a collaborative pair project,
+combining AI consulting, prompt engineering, Python integration,
+project management intelligence and software quality assurance.
+
+---
+
 ## 1. Project Purpose
 
 ProjectLens AI is a one-source, NotebookLM-style Python
